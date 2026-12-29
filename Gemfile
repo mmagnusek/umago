@@ -1,6 +1,6 @@
 source 'https://rubygems.org'
 
-ruby '3.3.6'
+ruby '4.1.0'
 
 gem 'autoprefixer-rails'
 gem 'bootstrap-kaminari-views'
